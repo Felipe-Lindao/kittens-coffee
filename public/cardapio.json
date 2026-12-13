@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nome": "Cappuccino Gatinho",
+    "preco": 14.90,
+    "descricao": "Cappuccino cremoso com leite vaporizado e desenho de rostinho de gato na espuma."
+  },
+  {
+    "id": 2,
+    "nome": "Latte de Baunilha",
+    "preco": 16.50,
+    "descricao": "Café espresso combinado com leite cremoso e um toque suave de baunilha."
+  },
+  {
+    "id": 3,
+    "nome": "Miau Brownie",
+    "preco": 12.00,
+    "descricao": "Brownie de chocolate meio amargo, macio por dentro e com cobertura de chocolate."
+  },
+  {
+    "id": 4,
+    "nome": "Purrfect Cookie",
+    "preco": 8.50,
+    "descricao": "Cookie artesanal com gotas de chocolate e formato de patinha de gato."
+  },
+  {
+    "id": 5,
+    "nome": "Chá do Ronrom",
+    "preco": 10.00,
+    "descricao": "Chá de frutas vermelhas servido quente, com aroma delicado e sabor adocicado."
+  },
+  {
+    "id": 6,
+    "nome": "Frappuccino Bigodes",
+    "preco": 18.90,
+    "descricao": "Bebida gelada de café com leite, gelo triturado, chantilly e calda de chocolate."
+  },
+  {
+    "id": 7,
+    "nome": "Cheesecat de Morango",
+    "preco": 15.00,
+    "descricao": "Cheesecake cremoso com base crocante de biscoito e cobertura de morangos."
+  },
+  {
+    "id": 8,
+    "nome": "Chocolate Quentinho",
+    "preco": 13.50,
+    "descricao": "Chocolate quente encorpado com leite e uma generosa camada de chantilly."
+  },
+  {
+    "id": 9,
+    "nome": "Waffle Patinhas",
+    "preco": 17.00,
+    "descricao": "Waffle crocante por fora e macio por dentro, servido com morangos e Nutella."
+  },
+  {
+    "id": 10,
+    "nome": "Cupcake Gatuno",
+    "preco": 11.00,
+    "descricao": "Cupcake de baunilha com cobertura de buttercream e decoração de orelhinhas de gato."
+  }
+]
